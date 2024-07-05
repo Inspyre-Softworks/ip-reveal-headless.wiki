@@ -7,7 +7,7 @@ The `print-version-info` command is a feature of the IP-Reveal Headless program 
 To use the `print-version-info` command, run the IP-Reveal Headless script with the following syntax:
 
 ```sh
-ip_reveal_headless.py print-version-info
+ip-reveal-headless print-version-info
 ```
 
 ### Options
@@ -19,7 +19,7 @@ ip_reveal_headless.py print-version-info
 To print the version information of IP-Reveal Headless and check for updates, you would use the following command:
 
 ```sh
-ip_reveal_headless.py print-version-info --update
+ip-reveal-headless print-version-info --update
 ```
 
 ### Output
