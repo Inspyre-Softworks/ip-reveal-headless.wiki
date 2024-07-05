@@ -38,3 +38,7 @@ The `print-version-info` command can also be invoked using the following aliases
 ### Note
 
 This command is part of a suite of utilities provided by IP-Reveal Headless for network diagnostics and information retrieval. It is designed to be simple to use and to provide essential information quickly and efficiently.
+
+----
+
+<p align="center"> <img src="https://github.com/Inspyre-Softworks/ip-reveal-headless/assets/43686206/5c48a405-d070-4e79-85b4-4997237c5e75)" /> </p>
