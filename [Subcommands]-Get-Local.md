@@ -4,16 +4,26 @@ The `get-local` command is a feature within the IP-Reveal Headless application d
 
 ### Usage
 
+#### Basic Usage
+
 To execute the `get-local` command, run the IP-Reveal Headless script with the command as an argument:
 
 ```sh
 ip-reveal-headless get-local
 ```
 
+#### Subshell Usage
+
 Using the `get-local` command in a subshell:
 
 ```sh
 streamlit run app.py --ip $(ip-reveal-headless get-local)
+```
+
+Or with the alias:
+
+```sh
+streamlit run app.py --ip $(ip-reveal local)
 ```
 
 ### Description
