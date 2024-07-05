@@ -10,6 +10,12 @@ To execute the `get-local` command, run the IP-Reveal Headless script with the c
 ip-reveal-headless get-local
 ```
 
+Using the `get-local` command in a subshell:
+
+```sh
+streamlit run app.py --ip $(ip-reveal-headless get-local)
+```
+
 ### Description
 
 When the `get-local` command is executed, IP-Reveal Headless initiates a network socket to determine the local IP address of the system on which it is running. The local IP address is then printed to the console, providing the user with immediate access to this important piece of network information.
